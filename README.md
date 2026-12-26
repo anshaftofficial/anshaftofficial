@@ -1,93 +1,150 @@
-# Hi there, I'm ANSH AFT 👋
-
-<h3 align="center">Cyber Security Researcher | Bug Finder | Dark Web Researcher</h3>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Cyber+Security+Researcher;Bug+Finder+%26+Bug+Bounty+Hunter;Dark+Web+Researcher;Penetration+Tester;OSINT+Investigator;Founder+of+ANSH+AFT+Mail" alt="Typing SVG" />
-</p>
-
----
-
-## 🧑‍💻 About Me
-
-I'm **ANSH TIWARI** — known to everyone simply as **ANSH AFT** — a 16-year-old **cyber security researcher**, **bug finder**, and **dark web researcher**.
-
-I hunt real vulnerabilities, responsibly report security bugs to companies, and study the hidden corners of the internet to help make the web a safer place for everyone.
-
-Every day I work on **penetration testing**, **threat hunting**, **OSINT investigations**, and **web-application security research** — and the community knows me by one name: **ANSH AFT**.
-
-- 🔭 Currently working on: **Penetration Testing & Web App Security**
-- 🌱 Learning: **Threat Hunting & OSINT Techniques**
-- 🐛 Passion: **Finding real vulnerabilities & responsible disclosure**
-- 🌑 Research: **Dark Web & Hidden Internet**
-- 🚀 Founder of: **[ANSH AFT Mail](https://ansh-aft-mail.netlify.app/)**
-- 💬 Ask me about: **Bug Bounty, OSINT, Web Security**
-- ⚡ Fun fact: **I hunt bugs before they hunt you**
-
----
-
-## 🛠️ Skills & Expertise
-
-### 🔐 Cyber Security
-![Penetration Testing](https://img.shields.io/badge/Penetration%20Testing-000000?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Bug Bounty](https://img.shields.io/badge/Bug%20Bounty-FF0000?style=for-the-badge&logo=bugcrowd&logoColor=white)
-![Vulnerability Research](https://img.shields.io/badge/Vulnerability%20Research-8B0000?style=for-the-badge&logo=hackaday&logoColor=white)
-![Threat Hunting](https://img.shields.io/badge/Threat%20Hunting-1E90FF?style=for-the-badge&logo=shieldsdotio&logoColor=white)
-![OSINT](https://img.shields.io/badge/OSINT-4B0082?style=for-the-badge&logo=googlescholar&logoColor=white)
-![Dark Web Research](https://img.shields.io/badge/Dark%20Web%20Research-2F2F2F?style=for-the-badge&logo=torproject&logoColor=white)
-
-### 🌐 Web & Tools
-![Web Security](https://img.shields.io/badge/Web%20Security-00C853?style=for-the-badge&logo=owasp&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-
----
-
-## 🚀 Featured Project
-
-### 📧 ANSH AFT Mail
-> A secure, privacy-focused mail platform — built and founded by **ANSH AFT**.
-
-🔗 **[https://ansh-aft-mail.netlify.app/](https://ansh-aft-mail.netlify.app/)**
-
----
-
-## 📊 GitHub Stats
+<div align="center">
+  <img src="assets/banner.svg" alt="ANSH AFT — ANSH TIWARI, Cyber Security Researcher" width="100%" />
+</div>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=chartreuse-dark&hide_border=true" alt="GitHub Stats" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=00FF41&center=true&vCenter=true&width=680&lines=Cyber+Security+Researcher;Web+Security+Learner;Vulnerability+Research;OSINT+Learner;Founder+of+ANSH+AFT+Mail" alt="ANSH AFT roles" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=chartreuse-dark&hide_border=true" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=chartreuse-dark&hide_border=true" alt="Top Languages" />
-</p>
-
----
-
-## 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://ansh-aft-mail.netlify.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Website-ANSH%20AFT%20Mail-00FF41?style=for-the-badge&logo=netlify&logoColor=black" alt="Website" />
+  <a href="https://github.com/anshaftofficial">
+    <img src="https://img.shields.io/badge/GitHub-anshaftofficial-050807?style=for-the-badge&logo=github&logoColor=00FF41" alt="GitHub" />
   </a>
-  <a href="https://github.com/YOUR_USERNAME" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-ANSH%20AFT-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <a href="https://anshaftofficial.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-ANSH%20AFT-00FF41?style=for-the-badge&logo=googlechrome&logoColor=050807" alt="ANSH AFT portfolio" />
+  </a>
+  <a href="https://ansh-aft-mail.netlify.app/">
+    <img src="https://img.shields.io/badge/Project-ANSH%20AFT%20Mail-050807?style=for-the-badge&logo=minutemailer&logoColor=00FF41" alt="ANSH AFT Mail" />
   </a>
 </p>
 
----
+<img src="assets/divider.svg" alt="" width="100%" />
+
+## About Me
+
+I'm **ANSH TIWARI**, known as **ANSH AFT**. I am a 16-year-old DAV CBSE student from Madhya Pradesh, India, passionate about cybersecurity, vulnerability research, web application security, OSINT and responsible disclosure. My goal is to understand security vulnerabilities and contribute to making the internet safer.
+
+I'm building my cybersecurity foundation in public: learning how web applications work, where they can fail, and how to report security issues carefully and responsibly. I am the founder of **ANSH AFT Mail** and build personal projects under the **ANSH AFT** brand.
+
+<table>
+  <tr>
+    <td><strong>Name</strong></td>
+    <td>ANSH TIWARI</td>
+  </tr>
+  <tr>
+    <td><strong>Also known as</strong></td>
+    <td>ANSH AFT</td>
+  </tr>
+  <tr>
+    <td><strong>Date of birth</strong></td>
+    <td>19 August 2011</td>
+  </tr>
+  <tr>
+    <td><strong>Age</strong></td>
+    <td>16 years</td>
+  </tr>
+  <tr>
+    <td><strong>Location</strong></td>
+    <td>Madhya Pradesh, India</td>
+  </tr>
+  <tr>
+    <td><strong>Education</strong></td>
+    <td>DAV CBSE student</td>
+  </tr>
+  <tr>
+    <td><strong>Focus</strong></td>
+    <td>Web application security, vulnerability research, OSINT and responsible disclosure</td>
+  </tr>
+  <tr>
+    <td><strong>Currently learning</strong></td>
+    <td>Linux, Python, Burp Suite, Wireshark and secure web development</td>
+  </tr>
+  <tr>
+    <td><strong>Projects</strong></td>
+    <td>ANSH AFT Mail and AFT Vehicle Info</td>
+  </tr>
+</table>
+
+## Current Focus
+
+- Learning web application security and common vulnerability classes.
+- Studying responsible vulnerability disclosure and clear security reporting.
+- Exploring OSINT methods and security research workflows.
+- Practising Linux, Python and security tooling in controlled environments.
+- Building useful, privacy-focused projects under the ANSH AFT brand.
+
+## Skills & Research Interests
+
+<p>
+  <img src="https://img.shields.io/badge/Web%20Application%20Security-050807?style=flat-square&logo=owasp&logoColor=00FF41" alt="Web application security" />
+  <img src="https://img.shields.io/badge/Vulnerability%20Research-050807?style=flat-square&logo=hackaday&logoColor=00FF41" alt="Vulnerability research" />
+  <img src="https://img.shields.io/badge/OSINT-050807?style=flat-square&logo=googlescholar&logoColor=00FF41" alt="OSINT" />
+  <img src="https://img.shields.io/badge/Responsible%20Disclosure-050807?style=flat-square&logo=securityscorecard&logoColor=00FF41" alt="Responsible disclosure" />
+  <img src="https://img.shields.io/badge/Threat%20Hunting-050807?style=flat-square&logo=shieldsdotio&logoColor=00FF41" alt="Threat hunting" />
+  <img src="https://img.shields.io/badge/Penetration%20Testing-050807?style=flat-square&logo=kalilinux&logoColor=00FF41" alt="Penetration testing" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-050807?style=flat-square&logo=html5&logoColor=00FF41" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-050807?style=flat-square&logo=css3&logoColor=00FF41" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-050807?style=flat-square&logo=javascript&logoColor=00FF41" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Python-050807?style=flat-square&logo=python&logoColor=00FF41" alt="Python" />
+  <img src="https://img.shields.io/badge/Linux-050807?style=flat-square&logo=linux&logoColor=00FF41" alt="Linux" />
+  <img src="https://img.shields.io/badge/Git-050807?style=flat-square&logo=git&logoColor=00FF41" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-050807?style=flat-square&logo=github&logoColor=00FF41" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Burp%20Suite-050807?style=flat-square&logo=burpsuite&logoColor=00FF41" alt="Burp Suite" />
+  <img src="https://img.shields.io/badge/Wireshark-050807?style=flat-square&logo=wireshark&logoColor=00FF41" alt="Wireshark" />
+</p>
+
+<sub>Listed as learning and research interests, not professional certification claims.</sub>
+
+<img src="assets/divider.svg" alt="" width="100%" />
+
+## Featured Projects
+
+### AFT Vehicle Info
+
+A vehicle information platform developed under the ANSH AFT brand.
+
+[Visit AFT Vehicle Info](https://aft-vehicle-info.vercel.app/)
+
+### ANSH AFT Mail
+
+A privacy-focused mail platform developed under the ANSH AFT brand.
+
+[Visit ANSH AFT Mail](https://ansh-aft-mail.netlify.app/)
+
+## GitHub Activity
 
 <p align="center">
-  <i>"Hunting vulnerabilities. Reporting responsibly. Making the web safer — one bug at a time."</i>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anshaftofficial&theme=chartreuse-dark" alt="ANSH AFT GitHub profile summary" width="100%" />
 </p>
 
 <p align="center">
-  <b>— ANSH AFT 🛡️</b>
+  <img src="https://streak-stats.demolab.com?user=anshaftofficial&theme=dark&hide_border=true&background=050807&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideLabels=C9D7CD&dates=8FAE98" alt="ANSH AFT GitHub streak" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=anshaftofficial&theme=chartreuse-dark" alt="ANSH AFT most-used languages" height="165" />
+</p>
+
+<img src="assets/divider.svg" alt="" width="100%" />
+
+## Connect
+
+<p align="center">
+  <a href="https://anshaftofficial.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20ANSH%20AFT-00FF41?style=for-the-badge&logo=googlechrome&logoColor=050807" alt="Visit the ANSH AFT portfolio" />
+  </a>
+  <a href="https://github.com/anshaftofficial">
+    <img src="https://img.shields.io/badge/GitHub-Follow-050807?style=for-the-badge&logo=github&logoColor=00FF41" alt="Follow ANSH AFT on GitHub" />
+  </a>
+  <a href="https://aft-vehicle-info.vercel.app/">
+    <img src="https://img.shields.io/badge/Project-AFT%20Vehicle%20Info-050807?style=for-the-badge&logo=vercel&logoColor=00FF41" alt="AFT Vehicle Info" />
+  </a>
+</p>
+
+<p align="center">
+  <em>Learning security. Reporting responsibly. Building for a safer web.</em>
+</p>
+
+<p align="center">
+  <strong>ANSH AFT — ANSH TIWARI</strong>
 </p>
